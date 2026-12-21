@@ -1,0 +1,24 @@
+# Kat Kat
+
+Telefonda tek dokunuşla oynanan 3D kat dizme ve şehir kurma oyunu.
+
+**Oyna:** https://akincionur-ui.github.io/kat-kat/
+
+Sürüm 0.5 (deneme sürümü)
+
+## Nasıl oynanır?
+
+Vinç katı getirir, kat binanın üstüne gelince ekrana dokunursun. Taşan kısım kesilir ve bina incelir. Tam oturtursan pencereler yanar ve daha çok kişi taşınır. Biten bina şehrinde kalır.
+
+- 34 mahalle, 306 bina
+- Rüzgâr, buz, hızlı kat, dar temel ve kararsız vinç gibi zorluklar
+- Uzaya kadar çıkan sınırsız kule
+- Altın kazandıran iki ek oyun: Gece kuryesi ve Küp devirme
+
+## Notlar
+
+Güncel bir telefon ya da bilgisayar tarayıcısı yeterlidir, kurulum gerekmez. İlerleme, oynanan cihazın tarayıcısında saklanır.
+
+## Haklar
+
+Copyright (c) 2026 akincionur-ui. Tüm hakları saklıdır. Oyun oynanmak için paylaşılmıştır. Kodu, görselleri ve müziği izinsiz kopyalanamaz, değiştirilemez, dağıtılamaz ya da ticari amaçla kullanılamaz.
