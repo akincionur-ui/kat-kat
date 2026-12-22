@@ -1,4 +1,4 @@
-const C='kat-1.3',F=['./','manifest.webmanifest','icon-192.png','icon-512.png','apple-180.png'];
+const C='kat-1.4',F=['./','manifest.webmanifest','icon-192.png','icon-512.png','apple-180.png'];
 self.addEventListener('install',e=>e.waitUntil(caches.open(C).then(c=>c.addAll(F.map(u=>new Request(u,{cache:'reload'})))).then(()=>self.skipWaiting())));
 self.addEventListener('activate',e=>e.waitUntil(caches.keys().then(k=>Promise.all(k.filter(n=>n.startsWith('kat-')&&n!==C&&n!=='kat-yazi').map(n=>caches.delete(n)))).then(()=>self.clients.claim())));
 self.addEventListener('fetch',e=>{const r=e.request,u=new URL(r.url);if(r.method!=='GET')return;

@@ -4,7 +4,7 @@ Telefonda tek dokunuşla oynanan 3D kat dizme ve şehir kurma oyunu.
 
 **Oyna:** https://akincionur-ui.github.io/kat-kat/
 
-Sürüm 1.3 (deneme sürümü)
+Sürüm 1.4 (deneme sürümü)
 
 ## Nasıl oynanır?
 
@@ -14,7 +14,7 @@ Vinç katı getirir, kat binanın üstüne gelince ekrana dokunursun. Taşan kı
 - Rüzgâr, buz, hızlı kat, dar temel ve sallanan kule gibi zorluklar
 - Uzaya kadar çıkan sınırsız kule
 - Altın kazandıran üç ek oyun: Gece kuryesi, Küp devirme ve Çatı kurtarma
-- Günlük görevler, 18 rozet ve dilekleri olan şehir sakinleri
+- Günlük görevler, 60 rozet ve dilekleri olan şehir sakinleri
 - Sandıklardan çıkan ve şehri süsleyen 8 hazine
 - Bina süsleme, özel gün süsleri ve şehir fotoğrafı
 
