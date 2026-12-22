@@ -4,7 +4,7 @@ Telefonda tek dokunuşla oynanan 3D kat dizme ve şehir kurma oyunu.
 
 **Oyna:** https://akincionur-ui.github.io/kat-kat/
 
-Sürüm 1.1 (deneme sürümü)
+Sürüm 1.2 (deneme sürümü)
 
 ## Nasıl oynanır?
 
